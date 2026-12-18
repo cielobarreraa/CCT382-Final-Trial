@@ -1,0 +1,54 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03072d598ba01cd44a61f8187ffe2ae0, type: 3}
+  m_Name: GrappleConfig_Standard
+  m_EditorClassIdentifier: Assembly-CSharp::GrappleConfigSO
+  maxRange: 25
+  grappleLayers:
+    serializedVersion: 2
+    m_Bits: 8
+  ropeSpeed: 40
+  ropeThickness: 0.1
+  pullSpeed: 18
+  pullAcceleration: 50
+  stopDistance: 2.5
+  maxPullTime: 2
+  exitMomentum: 0.4
+  exitUpBoost: 4
+  momentumTime: 0.3
+  maxEnergy: 3
+  energyCost: 1
+  regenPerSecond: 0.5
+  regenDelay: 1
+  cooldown: 0.2
+  fireSounds:
+  - {fileID: 8300000, guid: 5b2763ce1a0aae34fbe405f159b111ea, type: 3}
+  - {fileID: 8300000, guid: 5b2763ce1a0aae34fbe405f159b111ea, type: 3}
+  attachSounds:
+  - {fileID: 8300000, guid: 7b82b0a644869c04691c150c4777264e, type: 3}
+  releaseSounds:
+  - {fileID: 8300000, guid: 656c973510030af4081f5458933cbb0d, type: 3}
+  failSounds:
+  - {fileID: 8300000, guid: ca1135298cfcd5a44a32d5049f2d9bd2, type: 3}
+  minPitch: 0.9
+  maxPitch: 1.15
+  minVolume: 0.8
+  maxVolume: 1
+  reelLoop: {fileID: 8300000, guid: 7d34cf6580bdbbd45a0368d873e400e7, type: 3}
+  reelMinPitch: 0.8
+  reelMaxPitch: 1.6
+  reelVolume: 0.6
+  pullFieldOfView: 75
+  fovSmoothing: 8
+  impactPrefab: {fileID: 608664545855357205, guid: 6bff14b0532999242bf198ce939a93b9, type: 3}
+  flashDuration: 0.2
+  aimedFlashAmount: 0.35

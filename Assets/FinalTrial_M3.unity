@@ -2411,7 +2411,7 @@ GameObject:
   - component: {fileID: 123891137}
   - component: {fileID: 123891136}
   - component: {fileID: 123891135}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Cover_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -7463,8 +7463,8 @@ Transform:
   m_GameObject: {fileID: 297414219}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 3.5, y: 2, z: 10}
-  m_LocalScale: {x: 3, y: 4, z: 0.5}
+  m_LocalPosition: {x: 5, y: 2, z: 10}
+  m_LocalScale: {x: 4, y: 4, z: 0.5}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -7971,8 +7971,8 @@ Transform:
   m_GameObject: {fileID: 325537446}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: -3.5, y: 2, z: 10}
-  m_LocalScale: {x: 3, y: 4, z: 0.5}
+  m_LocalPosition: {x: -5, y: 2, z: 10}
+  m_LocalScale: {x: 4, y: 4, z: 0.5}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -18828,7 +18828,7 @@ GameObject:
   - component: {fileID: 870933466}
   - component: {fileID: 870933465}
   - component: {fileID: 870933464}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Pillar_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -20211,7 +20211,7 @@ MonoBehaviour:
   - {fileID: 1703219192}
   sightMask:
     serializedVersion: 2
-    m_Bits: 59
+    m_Bits: 187
   visionRange: 12
   fieldOfView: 90
   waitAtWaypoint: 2
@@ -23096,7 +23096,7 @@ GameObject:
   - component: {fileID: 1026151925}
   - component: {fileID: 1026151924}
   - component: {fileID: 1026151923}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Cover_2
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -31271,7 +31271,7 @@ GameObject:
   - component: {fileID: 1240660124}
   - component: {fileID: 1240660123}
   - component: {fileID: 1240660122}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Pillar_1
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -38100,7 +38100,7 @@ MonoBehaviour:
   Orbits:
     Top:
       Radius: 1.5
-      Height: 5
+      Height: 3.5
     Center:
       Radius: 3
       Height: 2.25
@@ -38172,21 +38172,21 @@ MonoBehaviour:
   IgnoreTag: Player
   TransparentLayers:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 128
   MinimumDistanceFromTarget: 0.1
   AvoidObstacles:
     Enabled: 1
     DistanceLimit: 0
-    MinimumOcclusionTime: 0.4
-    CameraRadius: 0.3
+    MinimumOcclusionTime: 0.5
+    CameraRadius: 0.5
     UseFollowTarget:
       Enabled: 0
       YOffset: 0
     Strategy: 0
     MaximumEffort: 4
-    SmoothingTime: 1
-    Damping: 0.8
-    DampingWhenOccluded: 0.2
+    SmoothingTime: 1.5
+    Damping: 2
+    DampingWhenOccluded: 0.5
   ShotQualityEvaluation:
     Enabled: 0
     OptimalDistance: 10
@@ -41777,7 +41777,7 @@ GameObject:
   - component: {fileID: 1814968994}
   - component: {fileID: 1814968993}
   - component: {fileID: 1814968992}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Cover_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -46019,7 +46019,7 @@ GameObject:
   - component: {fileID: 2084141661}
   - component: {fileID: 2084141660}
   - component: {fileID: 2084141659}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Pillar_3
   m_TagString: Untagged
   m_Icon: {fileID: 0}

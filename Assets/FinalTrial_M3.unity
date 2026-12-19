@@ -31012,7 +31012,7 @@ GameObject:
   - component: {fileID: 1189241688}
   - component: {fileID: 1189241687}
   - component: {fileID: 1189241686}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Tower
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -35528,7 +35528,7 @@ MonoBehaviour:
   m_Center: {x: 0, y: 2, z: 0}
   m_LayerMask:
     serializedVersion: 2
-    m_Bits: 59
+    m_Bits: 4294967295
   m_UseGeometry: 0
   m_DefaultArea: 0
   m_GenerateLinks: 0
@@ -35539,7 +35539,7 @@ MonoBehaviour:
   m_OverrideVoxelSize: 0
   m_VoxelSize: 0.16666667
   m_MinRegionArea: 2
-  m_NavMeshData: {fileID: 23800000, guid: 6b4d5d9babd615f4db01e307357abee5, type: 2}
+  m_NavMeshData: {fileID: 23800000, guid: 7d2952927f77a9e43bb288cb872b4382, type: 2}
   m_BuildHeightMesh: 0
 --- !u!4 &1465767116
 Transform:
@@ -38177,7 +38177,7 @@ MonoBehaviour:
   AvoidObstacles:
     Enabled: 1
     DistanceLimit: 0
-    MinimumOcclusionTime: 0.5
+    MinimumOcclusionTime: 1
     CameraRadius: 0.5
     UseFollowTarget:
       Enabled: 0
@@ -38186,7 +38186,7 @@ MonoBehaviour:
     MaximumEffort: 4
     SmoothingTime: 1.5
     Damping: 2
-    DampingWhenOccluded: 0.5
+    DampingWhenOccluded: 1
   ShotQualityEvaluation:
     Enabled: 0
     OptimalDistance: 10
@@ -38787,7 +38787,7 @@ GameObject:
   - component: {fileID: 1635334271}
   - component: {fileID: 1635334270}
   - component: {fileID: 1635334269}
-  m_Layer: 0
+  m_Layer: 7
   m_Name: Spiral_Staircase
   m_TagString: Untagged
   m_Icon: {fileID: 0}
